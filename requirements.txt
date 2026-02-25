@@ -1,6 +1,6 @@
 aiofiles==24.1.0
 apscheduler==3.10.4
-asyncio==3.4.3
+asyncio==4.0.0
 beautifulsoup4==4.12.3
 cachetools==5.2.0
 captcha==0.6.0
